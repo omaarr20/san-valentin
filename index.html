@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>¿Quieres ser mi San Valentín? 💘</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fondo de corazones -->
+  <div class="hearts" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <header class="top">
+      <div class="badge">💌 San Valentín</div>
+      <h1>Oye… tengo una pregunta importante 🫣</h1>
+      <p class="subtitle">Hice esta paginita con nosotros con el fin de...</p>
+    </header>
+
+    <!-- Galería -->
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <h2>Nuestras fotos 📸</h2>
+          <p>9 momentitos de nosotros (y los que nos faltan por vivir).</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <div class="ph"><img src="foto1.jpeg" alt="Foto 1" loading="lazy"></div>
+        <div class="ph"><img src="foto2.jpeg" alt="Foto 2" loading="lazy"></div>
+        <div class="ph"><img src="foto3.jpeg" alt="Foto 3" loading="lazy"></div>
+        <div class="ph"><img src="foto4.jpeg" alt="Foto 4" loading="lazy"></div>
+        <div class="ph"><img src="foto5.jpeg" alt="Foto 5" loading="lazy"></div>
+        <div class="ph"><img src="foto6.jpeg" alt="Foto 6" loading="lazy"></div>
+        <div class="ph"><img src="foto7.jpeg" alt="Foto 7" loading="lazy"></div>
+        <div class="ph"><img src="foto8.jpeg" alt="Foto 8" loading="lazy"></div>
+        <div class="ph"><img src="foto9.jpeg" alt="Foto 9" loading="lazy"></div>
+      </div>
+    </section>
+
+    <!-- Pregunta -->
+    <section class="card ask" id="askCard">
+      <h2 class="question">¿Quieres ser mi San Valentín? 💖</h2>
+      <p class="note">OJO: Piensa bien tu respuesta, ya que la respuesta es válida para todos los San Valentín por el resto de tu vida.</p>
+
+      <div class="buttons" id="btnArea">
+        <button class="btn yes" id="yesBtn">Sí 🥰</button>
+        <button class="btn no" id="noBtn">No 😅</button>
+      </div>
+
+      <div class="result" id="result" hidden>
+        <h3>¡Siiii! 💕</h3>
+        <p>
+          Gracias por hacerme tan feliz.
+          <span class="tiny">Entonces te espero el 14 para darte un abrazo (y un besote).</span>
+        </p>
+        <div class="mini-actions">
+          <button class="btn ghost" id="replay">Repetir 💞</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Hecho con amor para mi princesa 💘</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
